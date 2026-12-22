@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi👋
 
 <!--
 **srihari0927/srihari0927** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
